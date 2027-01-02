@@ -19,7 +19,7 @@
 I'm an IT student in the dual degree (B.Tech + M.Tech) program at **ABV-IIITM Gwalior**. I build for the web, contribute to open source, and practise DSA in C++.
 
 - 🏆 **Tech 4 Bharat finalist:** top 64 of 3,500+ teams
-- 🌱 **GSSoC 2026:** 14 merged PRs across 4 projects, ranked #516 of 47,924 participants
+- 🌱 **GSSoC 2026:** 14 merged PRs across 4 projects, ranked #476 of 47,924 participants
 - 🧩 **DSA:** 300+ problems solved across LeetCode and Codeforces
 
 ---
