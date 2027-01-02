@@ -43,8 +43,8 @@ Organised by [GAVS (Global Accelerator Vision Summit)](https://www.f6s.com/globa
 
 | Program | Role | Final rank | Merged PRs |
 |:--|:--|:--|:--|
-| **GSSoC 2026** | Contributor | **#516** of 47,924 (top 2%) | 14 |
-| **NSoC 2026** | Contributor | **#199** | – |
+| **GSSoC 2026** | Contributor | **#476** of 47,924 (top 2%) | 14 |
+| **NSoC 2026** | Contributor | **#199** | 6 |
 
 **Selected GSSoC contributions**
 
